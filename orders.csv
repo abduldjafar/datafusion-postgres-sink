@@ -1,0 +1,41 @@
+order_id,customer_id,total_amount,order_date,product_name,quantity,status,is_premium,notes
+1,101,299.99,2024-01-15,Laptop Pro,1,completed,true,High-end gaming laptop
+2,102,89.50,2024-01-16,Wireless Mouse,2,pending,false,Bluetooth enabled
+3,103,1299.00,2024-01-17,Smartphone X,1,completed,true,Latest model with 5G
+4,104,45.75,2024-01-18,USB Cable,3,shipped,false,USB-C to Lightning
+5,105,599.99,2024-01-19,Monitor 4K,1,completed,true,27-inch 4K display
+6,106,25.99,2024-01-20,Phone Case,1,cancelled,false,Protective silicone case
+7,107,189.99,2024-01-21,Headphones,1,completed,false,Noise-cancelling wireless
+8,108,75.50,2024-01-22,Keyboard,1,pending,false,Mechanical gaming keyboard
+9,109,999.99,2024-01-23,Tablet Pro,1,completed,true,12.9-inch with stylus
+10,110,15.99,2024-01-24,Screen Cleaner,2,shipped,false,Microfiber cloth included
+11,111,449.99,2024-01-25,Smart Watch,1,completed,true,Health monitoring features
+12,112,35.00,2024-01-26,Power Bank,1,pending,false,20000mAh capacity
+13,113,799.99,2024-01-27,Camera,1,completed,true,Mirrorless digital camera
+14,114,120.50,2024-01-28,External SSD,1,shipped,false,1TB portable storage
+15,115,89.99,2024-01-29,Webcam HD,1,completed,false,1080p video quality
+16,116,250.00,2024-01-30,Printer,1,pending,false,Wireless color printer
+17,117,65.99,2024-01-31,Router,1,completed,false,WiFi 6 enabled
+18,118,399.99,2024-02-01,Graphics Card,1,completed,true,Gaming performance GPU
+19,119,199.99,2024-02-02,Speakers,1,shipped,false,Bluetooth stereo pair
+20,120,79.99,2024-02-03,Desk Lamp,1,completed,false,LED with USB charging
+21,121,1599.99,2024-02-04,Workstation,1,completed,true,Professional desktop PC
+22,122,39.99,2024-02-05,Mouse Pad,1,pending,false,Extra large gaming pad
+23,123,299.99,2024-02-06,Docking Station,1,completed,false,USB-C hub with HDMI
+24,124,149.99,2024-02-07,Microphone,1,shipped,false,USB condenser mic
+25,125,599.99,2024-02-08,Chair,1,completed,false,Ergonomic office chair
+26,126,25.50,2024-02-09,Cable Management,3,pending,false,Adhesive cable clips
+27,127,899.99,2024-02-10,Projector,1,completed,true,4K home theater projector
+28,128,45.99,2024-02-11,Stand,1,shipped,false,Adjustable laptop stand
+29,129,179.99,2024-02-12,Hard Drive,1,completed,false,2TB external storage
+30,130,99.99,2024-02-13,Cooling Pad,1,pending,false,Laptop cooling solution
+31,101,199.99,2024-02-14,Tablet,1,completed,false,10-inch Android tablet
+32,102,349.99,2024-02-15,Smart TV,1,shipped,true,55-inch 4K Smart TV
+33,103,59.99,2024-02-16,Game Controller,1,completed,false,Wireless gaming controller
+34,104,799.99,2024-02-17,Laptop,1,pending,true,Business ultrabook
+35,105,129.99,2024-02-18,Fitness Tracker,1,completed,false,Heart rate monitoring
+36,106,89.99,2024-02-19,Earbuds,1,shipped,false,True wireless earbuds
+37,107,299.99,2024-02-20,Monitor,1,completed,false,24-inch Full HD display
+38,108,49.99,2024-02-21,Charger,1,pending,false,Fast charging adapter
+39,109,1199.99,2024-02-22,Desktop PC,1,completed,true,Gaming desktop computer
+40,110,19.99,2024-02-23,Cable,2,shipped,false,HDMI 2.1 cable 6ft
